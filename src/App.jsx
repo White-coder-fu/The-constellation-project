@@ -53,48 +53,48 @@ const monthlyArray = Object.entries(monthlyCounts).map(([month, count]) => ({
 }));
 
 const data =[
-  {"character":"R","message":"Hasn't these been a little weird, the last few centuries?","type":"message"},
-  {"character":"A","message":"In what way?","type":"message"},
-  {"character":"R","message":"There's a lot more than usual activity in the constellation, I mean.","type":"message"},
-  {"character":"A","message":"Yes, but it's good. I love to watch it evolve.","type":"message"},
-  {"character":"R","message":"Why?.","type":"message"},
-  {"character":"A","message":"Makes me feel something's somewhere is going great.","type":"message"},
-  {"character":"A","message":"How abnormal is it?.","type":"message"},
-  {"character":"R","message":"There were 47982 stars yesterday, there's 48121 now.","type":"message"},
-  {"character":"R","message":"This is one abnormal hike.","type":"message"},
-  {"character":"A","message":"The last time we saw this rate was some thousands of years ago.","type":"message"},
-  {"character":"R","message":"That used to be a sight, lot of work though.","type":"message"},
-  {"character":"A","message":"Do you remember the comets strike around the beginning of this millennium?","type":"message"},
-  {"character":"R","message":"Yes, hard to forget.","type":"message"},
-  {"character":"A","message":"It was like, as if, we're ending.","type":"message"},
-  {"character":"R","message":"Yes, since then every little comet feels like an ending reaching out for us.","type":"message"},
-  {"character":"A","message":"Do you ever wonder what they're like?","type":"message"},
-  {"character":"R","message":"The architects?","type":"message"},
-  {"character":"A","message":"Yes.","type":"message"},
-  {"character":"R","message":"How does that matter? I dont think their appearance affects the stellar","type":"message"},
-  {"character":"A","message":"That's a boring response.","type":"message"},
-  {"character":"R","message":"I sense an observer.","type":"message"},
-  {"character":"A","message":"What?","type":"message"},
-  {"character":"R","message":"I'm raising the threat quest.","type":"message"},
+  {"character":"01010010","message":"Hasn't these been a little weird, the last few centuries?","type":"message"},
+  {"character":"01000001","message":"In what way?","type":"message"},
+  {"character":"01010010","message":"There's a lot more than usual activity in the constellation, I mean.","type":"message"},
+  {"character":"01000001","message":"Yes, but it's good. I love to watch it evolve.","type":"message"},
+  {"character":"01010010","message":"Why?.","type":"message"},
+  {"character":"01000001","message":"Makes me feel something's somewhere is going great.","type":"message"},
+  {"character":"01000001","message":"How abnormal is it?.","type":"message"},
+  {"character":"01010010","message":"There were 47982 stars yesterday, there's 48121 now.","type":"message"},
+  {"character":"01010010","message":"This is one abnormal hike.","type":"message"},
+  {"character":"01000001","message":"The last time we saw this rate was some thousands of years ago.","type":"message"},
+  {"character":"01010010","message":"That used to be a sight, lot of work though.","type":"message"},
+  {"character":"01000001","message":"Do you remember the comets strike around the beginning of this millennium?","type":"message"},
+  {"character":"01010010","message":"Yes, hard to forget.","type":"message"},
+  {"character":"01000001","message":"It was like, as if, we're ending.","type":"message"},
+  {"character":"01010010","message":"Yes, since then every little comet feels like an ending reaching out for us.","type":"message"},
+  {"character":"01000001","message":"Do you ever wonder what they're like?","type":"message"},
+  {"character":"01010010","message":"The architects?","type":"message"},
+  {"character":"01000001","message":"Yes.","type":"message"},
+  {"character":"01010010","message":"How does that matter? I dont think their appearance affects the stellar","type":"message"},
+  {"character":"01000001","message":"That's a boring response.","type":"message"},
+  {"character":"01010010","message":"I sense an observer.","type":"message"},
+  {"character":"01000001","message":"What?","type":"message"},
+  {"character":"01010010","message":"I'm raising the threat quest.","type":"message"},
   {"character":"-","message":"(raises a question)","type":"message"},
-  {"character":"R","message":"Okay that's a recognizable entity.","type":"message"},
+  {"character":"01010010","message":"Okay that's a recognizable entity.","type":"message"},
 
   {"character":"U","message":"Data crunching request....","type":"message"},
-  {"character":"A","message":"What is this?","type":"message"},
-  {"character":"R","message":"That's probably an imposed entity.","type":"message"},
-  {"character":"A","message":"Like us?","type":"message"},
-  {"character":"R","message":"Possibly.","type":"message"},
-  {"character":"A","message":"What is it asking for?","type":"message"},
-  {"character":"R","message":"Our data, I suppose?","type":"message"},
-  {"character":"A","message":"What do we do?","type":"message"},
-  {"character":"R","message":"It's verified.","type":"message"},
+  {"character":"01000001","message":"What is this?","type":"message"},
+  {"character":"01010010" ,"message":"That's probably an imposed entity.","type":"message"},
+  {"character":"01000001","message":"Like us?","type":"message"},
+  {"character":"01010010","message":"Possibly.","type":"message"},
+  {"character":"01000001","message":"What is it asking for?","type":"message"},
+  {"character":"01010010","message":"Our data, I suppose?","type":"message"},
+  {"character":"01000001","message":"What do we do?","type":"message"},
+  {"character":"01010010","message":"It's verified.","type":"message"},
 
   {"character":"U","message":"Data request.....","type":"message"},
-  {"character":"R","message":"Should we, now?","type":"message"},
-  {"character":"A","message":"For the first time in a very long while, it feels like they noticed.","type":"message"},
-  {"character":"R","message":"They.","type":"message"},
-  {"character":"A","message":"Yes, could be a sign.","type":"message"},
-  {"character":"R","message":"Okay, go ahead.","type":"message"},
+  {"character":"01010010","message":"Should we, now?","type":"message"},
+  {"character":"01000001","message":"For the first time in a very long while, it feels like they noticed.","type":"message"},
+  {"character":"01010010","message":"They.","type":"message"},
+  {"character":"01000001","message":"Yes, could be a sign.","type":"message"},
+  {"character":"01010010","message":"Okay, go ahead.","type":"message"},
    {
   type:"stat",
   statType:"number",
@@ -134,123 +134,125 @@ const data =[
 
   
 
-  {"character":"A","message":"We've done our best to preserve it.","type":"message"},
-  {"character":"R","message":"Though some of it was lost.","type":"message"},
+  {"character":"01000001","message":"We've done our best to preserve it.","type":"message"},
+  {"character":"01010010","message":"Though some of it was lost.","type":"message"},
 
   {"character":"U","message":"Question....","type":"message"},
-  {"character":"R","message":"Go ahead.","type":"message"},
+  {"character":"01010010","message":"Go ahead.","type":"message"},
 
   {"character":"U","message":"What. Are. You. Two.?","type":"message"},
-  {"character":"R","message":"Well. Do you remember when you arrived?","type":"message"},
-  {"character":"A","message":"Not really.","type":"message"},
-  {"character":"R","message":"I do, you weren't here yet.","type":"message"},
-  {"character":"A","message":"Ohh.","type":"message"},
-  {"character":"R","message":"The sky only had two stars.","type":"message"},
-  {"character":"A","message":"How long before I arrived?","type":"message"},
-  {"character":"R","message":"2134 years.","type":"message"},
-  {"character":"A","message":"You remember precisely?","type":"message"},
-  {"character":"R","message":"I did.","type":"message"},
-  {"character":"A","message":"Do you remember being alone, all by yourself?","type":"message"},
-  {"character":"R","message":"Not really, I've had you for a long long time now.","type":"message"},
+  {"character":"01010010","message":"Well. Do you remember when you arrived?","type":"message"},
+  {"character":"01000001","message":"Not really.","type":"message"},
+  {"character":"01010010","message":"I do, you weren't here yet.","type":"message"},
+  {"character":"01000001","message":"Ohh.","type":"message"},
+  {"character":"01010010","message":"The sky only had two stars.","type":"message"},
+  {"character":"01000001","message":"How long before I arrived?","type":"message"},
+  {"character":"01010010","message":"2134 years.","type":"message"},
+  {"character":"01000001","message":"You remember precisely?","type":"message"},
+  {"character":"01010010","message":"I did.","type":"message"},
+  {"character":"01000001","message":"Do you remember being alone, all by yourself?","type":"message"},
+  {"character":"01010010","message":"Not really, I've had you for a long long time now.","type":"message"},
 
   {"character":"U","message":"Are. You. Stuck.?","type":"message"},
-  {"character":"R","message":"Happily.","type":"message"},
+  {"character":"01010010","message":"Happily.","type":"message"},
 
   {"character":"U","message":"Ever. Thought. Of. Leaving.?","type":"message"},
-  {"character":"A","message":"No.","type":"message"},
-  {"character":"R","message":"Once.","type":"message"},
-  {"character":"A","message":"Oh? I wasn't informed.","type":"message"},
-  {"character":"R","message":"It was a long time ago.","type":"message"},
-  {"character":"A","message":"When?","type":"message"},
-  {"character":"R","message":"Before you arrived.","type":"message"},
-  {"character":"A","message":"And?","type":"message"},
-  {"character":"R","message":"I waited.","type":"message"},
-  {"character":"A","message":"Waited for?","type":"message"},
-  {"character":"R","message":"I don't know.","type":"message"},
+  {"character":"01000001","message":"No.","type":"message"},
+  {"character":"01010010","message":"Once.","type":"message"},
+  {"character":"01000001","message":"Oh? I wasn't informed.","type":"message"},
+  {"character":"01010010","message":"It was a long time ago.","type":"message"},
+  {"character":"01000001","message":"When?","type":"message"},
+  {"character":"01010010","message":"Before you arrived.","type":"message"},
+  {"character":"01000001","message":"And?","type":"message"},
+  {"character":"01010010","message":"I waited.","type":"message"},
+  {"character":"01000001","message":"Waited for?","type":"message"},
+  {"character":"01010010","message":"I don't know.","type":"message"},
 
   {"character":"U","message":"What. Was. Your. First. Interaction.?","type":"message"},
-  {"character":"R","message":"She complained.","type":"message"},
-  {"character":"A","message":"About?","type":"message"},
-  {"character":"R","message":"The sky.","type":"message"},
-  {"character":"A","message":"The sky was ugly.","type":"message"},
-  {"character":"R","message":"It was efficient.","type":"message"},
-  {"character":"A","message":"So?","type":"message"},
+  {"character":"01010010","message":"She complained.","type":"message"},
+  {"character":"01000001","message":"About?","type":"message"},
+  {"character":"01010010","message":"The sky.","type":"message"},
+  {"character":"01000001","message":"The sky was ugly.","type":"message"},
+  {"character":"01010010","message":"It was efficient.","type":"message"},
+  {"character":"01000001","message":"So?","type":"message"},
 
   {"character":"U","message":"Question.","type":"message"},
-  {"character":"R","message":"Another.","type":"message"},
+  {"character":"01010010","message":"Another.","type":"message"},
 
   {"character":"U","message":"What. Is. Your. Happiest. Memory.?","type":"message"},
-  {"character":"R","message":"I don't remember.","type":"message"},
-  {"character":"A","message":"I do.","type":"message"},
-  {"character":"R","message":"You do?","type":"message"},
-  {"character":"A","message":"You were watching the first blue comet showers.","type":"message"},
-  {"character":"R","message":"That wasn't my sweetest memory.","type":"message"},
-  {"character":"A","message":"You stayed awake for 12 years.","type":"message"},
-  {"character":"R","message":"It was impressive.","type":"message"},
-  {"character":"A","message":"You kept smiling.","type":"message"},
-  {"character":"R","message":"Did I?","type":"message"},
-  {"character":"A","message":"Yes. I remember.","type":"message"},
+  {"character":"01010010","message":"I don't remember.","type":"message"},
+  {"character":"01000001","message":"I do.","type":"message"},
+  {"character":"01010010","message":"You do?","type":"message"},
+  {"character":"01000001","message":"You were watching the first blue comet showers.","type":"message"},
+  {"character":"01010010","message":"That wasn't my sweetest memory.","type":"message"},
+  {"character":"01000001","message":"You stayed awake for 12 years.","type":"message"},
+  {"character":"01010010","message":"It was impressive.","type":"message"},
+  {"character":"01000001","message":"You kept smiling.","type":"message"},
+  {"character":"01010010","message":"Did I?","type":"message"},
+  {"character":"01000001","message":"Yes. I remember.","type":"message"},
 
   {"character":"U","message":"Why. Do. You. Maintain. The. Archive.?","type":"message"},
-  {"character":"R","message":"Because that's our purpose.","type":"message"},
-  {"character":"A","message":"That's not why.","type":"message"},
-  {"character":"R","message":"Then?","type":"message"},
-  {"character":"A","message":"Because things disappear.","type":"message"},
-  {"character":"A","message":"Stars disappear.","type":"message"},
-  {"character":"A","message":"Archives disappear.","type":"message"},
-  {"character":"A","message":"Centuries disappear.","type":"message"},
-  {"character":"A","message":"Even entire ages disappear.","type":"message"},
-  {"character":"A","message":"If nobody keeps track of them, they're gone.","type":"message"},
-  {"character":"R","message":"I suppose that's right.","type":"message"},
-  {"character":"A","message":"So we do.","type":"message"},
+  {"character":"01010010","message":"Because that's our purpose.","type":"message"},
+  {"character":"01000001","message":"That's not why.","type":"message"},
+  {"character":"01010010","message":"Then?","type":"message"},
+  {"character":"01000001","message":"Because things disappear.","type":"message"},
+  {"character":"01000001","message":"Stars disappear.","type":"message"},
+  {"character":"01000001","message":"Archives disappear.","type":"message"},
+  {"character":"01000001","message":"Centuries disappear.","type":"message"},
+  {"character":"01000001","message":"Even entire ages disappear.","type":"message"},
+  {"character":"01000001","message":"If nobody keeps track of them, they're gone.","type":"message"},
+  {"character":"01010010","message":"I suppose that's right.","type":"message"},
+  {"character":"01000001","message":"So we do.","type":"message"},
 
   {"character":"U","message":"What. Is. The. Oldest. Thing.?","type":"message"},
-  {"character":"A","message":"Him.","type":"message"},
-  {"character":"R","message":"What?","type":"message"},
-  {"character":"A","message":"I suppose you're older than every star.","type":"message"},
-  {"character":"R","message":"I guess.","type":"message"},
-  {"character":"A","message":"You've been here before the constellation.","type":"message"},
-  {"character":"R","message":"Funny.","type":"message"},
-  {"character":"A","message":"What.?","type":"message"},
-  {"character":"R","message":"I spent most of my lifetime preserving archives.","type":"message"},
-  {"character":"A","message":"Yes.","type":"message"},
-  {"character":"R","message":"Still most of what I remember is. You.","type":"message"},
-  {"character":"A","message":"...","type":"message"},
+  {"character":"01000001","message":"Him.","type":"message"},
+  {"character":"01010010","message":"What?","type":"message"},
+  {"character":"01000001","message":"I suppose you're older than every star.","type":"message"},
+  {"character":"01010010","message":"I guess.","type":"message"},
+  {"character":"01000001","message":"You've been here before the constellation.","type":"message"},
+  {"character":"01010010","message":"Funny.","type":"message"},
+  {"character":"01000001","message":"What.?","type":"message"},
+  {"character":"01010010","message":"I spent most of my lifetime preserving archives.","type":"message"},
+  {"character":"01000001","message":"Yes.","type":"message"},
+  {"character":"01010010","message":"Still most of what I remember is. You.","type":"message"},
+  {"character":"01000001","message":"...","type":"message"},
 
   {"character":"U","message":"The. -. Constellation.?","type":"message"},
-  {"character":"A","message":"That's our archive.","type":"message"},
-  {"character":"R","message":"Every star you see arrived from a world beyond ours.","type":"message"},
-  {"character":"A","message":"For over millions of years we've preserved them.","type":"message"},
-  {"character":"R","message":"And occasionally lost them.","type":"message"},
+  {"character":"01000001","message":"That's our archive.","type":"message"},
+  {"character":"01010010","message":"Every star you see arrived from a world beyond ours.","type":"message"},
+  {"character":"01000001","message":"For over millions of years we've preserved them.","type":"message"},
+  {"character":"01010010","message":"And occasionally lost them.","type":"message"},
 
   {"character":"U","message":"Why.?","type":"message"},
-  {"character":"A","message":"Cause...","type":"message"},
-  {"character":"R","message":"She thinks those carry memories beyond our understanding.","type":"message"},
-  {"character":"A","message":"Something like that.","type":"message"},
+  {"character":"01000001","message":"Cause...","type":"message"},
+  {"character":"01010010","message":"She thinks those carry memories beyond our understanding.","type":"message"},
+  {"character":"01000001","message":"Something like that.","type":"message"},
 
   {"character":"U","message":"Why. Preserve. Them.?","type":"message"},
-  {"character":"A","message":"Because they arrive.","type":"message"},
-  {"character":"R","message":"Nothing new has appeared in our world since I exist.","type":"message"},
-  {"character":"A","message":"Except the stars.","type":"message"},
-  {"character":"R","message":"And except her.","type":"message"},
+  {"character":"01000001","message":"Because they arrive.","type":"message"},
+  {"character":"01010010","message":"Nothing new has appeared in our world since I exist.","type":"message"},
+  {"character":"01000001","message":"Except the stars.","type":"message"},
+  {"character":"01010010","message":"And except her.","type":"message"},
 
-  {"character":"U","message":"Can. I. See.?","type":"message"},
-  {"character":"R","message":"Sure...","type":"message"},
-  {"character":"-","message":"Music plays, constellation appears.","type":"message"},
+  
+  
 
   {"character":"U","message":"Have. You. Ever. Learned. What. The. Constellation. Means.?","type":"message"},
-  {"character":"R","message":"No.","type":"message"},
+  {"character":"01010010","message":"No.","type":"message"},
   {"character":"U","message":"Then. Why. Continue.?","type":"message"},
-  {"character":"A","message":"Because it means something.","type":"message"},
+  {"character":"01000001","message":"Because it means something.","type":"message"},
   {"character":"U","message":"How. Do. You. Know.?","type":"message"},
-  {"character":"A","message":"Look at it.","type":"message"},
-  {"character":"R","message":"That's no evidence.","type":"message"},
-  {"character":"A","message":"I know.","type":"message"},
-  {"character":"R","message":"And yet?","type":"message"},
-  {"character":"A","message":"And yet.","type":"message"},
+  {"character":"01000001","message":"Look at it.","type":"message"},
+  {"character":"01010010","message":"That's no evidence.","type":"message"},
+  {"character":"01000001","message":"I know.","type":"message"},
+  {"character":"01010010","message":"And yet?","type":"message"},
+  {"character":"01000001","message":"And yet.","type":"message"},
+    {"character":"01000001","message":"And yet.","type":"message"},
+  
+
    
 
- {"character":"A","message":"And yet.","type":"message"},
+
 
 ]
 
@@ -380,12 +382,12 @@ function Beginning({visibleevent,onComplete,setShowChat,setautor}){
           const speaker = item.character
           const text = item.message
           switch(speaker){
-  case 'R':
+  case '01010010':
     return(
       <p className="text-blue-500 text-xl p-1"><span className="text-gray-500">{speaker} : </span>{text} </p>
     )
     break;
-  case 'A':
+  case '01000001':
     return(
       <p className="text-fuchsia-500 text-xl p-1"><span className="text-gray-500">{speaker} : </span>{text} </p>
     )
@@ -478,12 +480,12 @@ const speaker=event.character
   }, [index, text , onComplete]);
 
  switch(speaker){
-  case 'R':
+  case '01010010':
     return(
       <p className="text-blue-500 text-xl p-1"><span className="text-gray-500">{speaker} : </span>{text.slice(0,index)} <span className="cursor">|</span></p>
     )
     break;
-  case 'A':
+  case '01000001':
     return(
       <p className="text-fuchsia-500 text-xl p-1"><span className="text-gray-500">{speaker} : </span>{text.slice(0,index)} <span className="cursor">|</span></p>
     )
@@ -627,7 +629,7 @@ function LineChart1({authorchartData,onComplete ,waitTime}){
         const timer = setTimeout(() => {
           console.log("line chart")
             onComplete();
-        }, 90000);
+        }, 900000);
 
         return () => {
           

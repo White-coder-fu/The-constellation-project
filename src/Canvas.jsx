@@ -16,7 +16,7 @@ useEffect(() => {
   fetch("/stats.json")
     .then(res => res.json())
     .then(data => {
-      const filtered = data.filter((_, index) => index % 6 === 0);
+      const filtered = data.filter((_, index) => index % 5 === 0);
 
       const processed = filtered.map(msg => ({
         ...msg,
@@ -31,9 +31,9 @@ useEffect(() => {
         }),
 
         position: [
-          (Math.random() ) * 1250,
-          (Math.random() ) * 1250,
-          (Math.random() ) * 1250,
+          (Math.random() -0.5) * 750,
+          (Math.random()-0.5 ) * 750,
+          (Math.random() -0.5) * 750,
         ],
       }));
 
